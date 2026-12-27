@@ -1,7 +1,7 @@
 #import "/templates/fuwari.typ": *
 
 #show: post.with(
-  title: "竹取拾遗物语——十二·姑置徒仇始自怡",
+  title: "竹取拾遗物语——十二·姑置徒仇犹自怡",
   date: "2026-12-28",
   tags: ("故事", "东方", "月都", "蓬莱山辉夜"),
   category: "竹取拾遗物语",
